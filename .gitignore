@@ -1,0 +1,17 @@
+# 操作系统 / 编辑器生成文件
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.log
+~$*
+
+# 依赖与构建产物（本项目为单文件静态页，通常不会产生）
+node_modules/
+dist/
