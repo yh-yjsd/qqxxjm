@@ -166,7 +166,3 @@ qqxxjm/
 ## 更新记录
 
 见 [CHANGELOG.md](CHANGELOG.md)。
-
-## 许可证
-
-[MIT](LICENSE) © 2026 伤心the_bee
