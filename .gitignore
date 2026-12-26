@@ -15,3 +15,6 @@ desktop.ini
 # 依赖与构建产物（本项目为单文件静态页，通常不会产生）
 node_modules/
 dist/
+
+# 标准化补充
+.env
